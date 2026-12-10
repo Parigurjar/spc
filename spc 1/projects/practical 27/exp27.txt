@@ -1,0 +1,2 @@
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+Concept Used: Structures (struct), dot (.) operator, conditional statement (if), modulus operator, and integer division.

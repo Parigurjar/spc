@@ -1,0 +1,2 @@
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+Concept Used: Multi-dimensional (2D) arrays, nested for loops, and conditional statements (if).

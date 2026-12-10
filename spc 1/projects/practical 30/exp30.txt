@@ -1,0 +1,2 @@
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+Concept Used: Strings, string.h library functions (strlen, strcat, strcpy, strcmp, strrev), do-while loop, and switch-case statement.

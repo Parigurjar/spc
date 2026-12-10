@@ -1,0 +1,2 @@
+Aim: While an array of integers is given, find all duplicates in the array.
+Concept Used: 1D arrays, nested for loops, conditional statements (if), flag variable, and break statement.
